@@ -1,0 +1,11 @@
+[tools]
+node = "26"
+"npm:html-validate" = "11.30.0"
+lychee = "0.24.2"
+
+# ページから参照しているローカルのファイルがあるか確かめる
+[tasks.test]
+run = "lychee --offline dist/index.html"
+
+[tasks.lint]
+run = "html-validate dist/index.html"
